@@ -59,7 +59,7 @@ Before every sync, the app automatically validates all mappings. If a Zendesk se
 
 You can manage sync operations directly from the space settings page. This includes running the first sync, monitoring progress, and recovering from errors.
 
-### **Manual Sync**
+### Manual Sync
 
 The first time you configure a space, you’ll need to run an initial sync. This synchronises all pages that fall under the selected mode (full space or selective).
 
